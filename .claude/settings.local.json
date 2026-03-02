@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__sentry__sandbox_get_context",
+      "mcp__sentry__sandbox_get_packages",
+      "mcp__sentry__sandbox_file_operations",
+      "mcp__sentry__sandbox_execute_bash",
+      "mcp__sentry__sandbox_execute_code",
+      "mcp__sentry__browser_navigate",
+      "mcp__sentry__browser_screenshot",
+      "mcp__sentry__browser_evaluate",
+      "mcp__sentry__sandbox_str_replace_editor",
+      "mcp__sentry__browser_form_input_fill",
+      "mcp__sentry__browser_select",
+      "mcp__sentry__browser_get_clickable_elements",
+      "mcp__sentry__browser_click",
+      "mcp__sentry__sandbox_get_browser_info",
+      "mcp__sentry__*"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "sentry"
+  ]
+}
